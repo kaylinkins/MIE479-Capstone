@@ -1,9 +1,4 @@
-"""Forecast-input adapter for the existing finite-scenario CVaR MPO solvers.
-
-Expected returns and loss scenarios are separate inputs: changing a mean forecast
-never translates or rescales the scenario distribution used to measure CVaR.
-"""
-from __future__ import annotations"""Regime-aware and regime-switching policies for the CVaR MPO solver.
+"""Regime-aware and regime-switching policies for the CVaR MPO solver.
 
 Expected returns and loss scenarios are separate inputs: changing a mean forecast
 never translates or rescales the scenario distribution used to measure CVaR.
